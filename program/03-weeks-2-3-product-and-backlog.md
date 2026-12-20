@@ -1,5 +1,13 @@
 # 🧭 Weeks 2-3: product and backlog
 
+## First 1:1 with each person (30 min each)
+
+Only listen. What works here, what doesn't, what would you change first?
+
+| Person | What I heard |
+|---|---|
+| | |
+
 ## Our product in my words (2 h)
 
 [3 sentences, no slides: who we help, with what, why now. Say it to the PM and your mentor.]
